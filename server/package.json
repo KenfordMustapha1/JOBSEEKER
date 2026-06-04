@@ -1,0 +1,22 @@
+{
+  "name": "govportal-server",
+  "version": "1.0.0",
+  "description": "Government portal API with auth and admin",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/runWithSystemCa.js index.js",
+    "dev": "node scripts/runWithSystemCa.js --watch index.js",
+    "seed": "node scripts/runWithSystemCa.js scripts/seedAdmin.js",
+    "test:db": "node scripts/runWithSystemCa.js scripts/testConnection.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-validator": "^7.2.0",
+    "googleapis": "^173.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.0"
+  }
+}
