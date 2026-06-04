@@ -4,3 +4,4 @@ client/build/
 .DS_Store
 *.log
 .npm
+"server/config/google-sheets-key.json" 
